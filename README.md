@@ -2,6 +2,11 @@
 
 Reconstrucción desde cero de MotoShots, pensada para escalar de cientos a 5,000–10,000+ usuarios.
 
+## Producción (Netlify)
+
+- Biker: https://motogram.netlify.app/login
+- Fotógrafo (Studio): https://motogram.netlify.app/studio/login
+
 ## Stack
 
 - React 18 + Vite + TypeScript
